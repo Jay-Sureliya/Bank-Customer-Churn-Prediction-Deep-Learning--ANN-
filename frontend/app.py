@@ -132,7 +132,7 @@ with col_result:
             "EstimatedSalary": estimated_salary
         }
         
-        API_URL = "http://127.0.0.1:8000/predict"
+        API_URL = "https://bank-customer-churn-prediction-deep.onrender.com/predict"
         
         with st.spinner("Analyzing neural network patterns..."):
             try:
